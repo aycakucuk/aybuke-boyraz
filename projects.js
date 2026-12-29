@@ -5,8 +5,8 @@ const P=[
   "role": "Art Direction, Creative Production & Social Media Management",
   "photo": "Can Mete",
   "text": [
-   "An ongoing three-year collaboration with Casa Lavanda, overseeing creative production and social media management. Guided by the changing seasons, the visual narrative explores the relationship between gastronomy, architecture, and nature. Seasonal food and interior photography, alongside lifestyle content, captures the evolving atmosphere of Casa Lavanda throughout the year.",
-   "Casa Lavanda ile üç yıldır devam eden, kreatif prodüksiyon ve sosyal medya yönetimini kapsayan bir iş birliği. Mevsimsel dönüşümlerden ilham alan görsel anlatı, gastronomi, mimari ve doğa arasındaki ilişkiyi ele alıyor. Mevsimlere göre kurgulanan yemek, mekân ve yaşam tarzı çekimleri, Casa Lavanda’nın yıl boyunca değişen atmosferini yansıtıyor."
+   "An ongoing three-year collaboration with Casa Lavanda, overseeing creative production and social media management. Guided by the changing seasons, the visual narrative explores the relationship between gastronomy, architecture, and nature. Seasonal food and interior photography, alongside lifestyle content, captures the evolving atmosphere of Casa Lavanda throughout the year. The project was developed at Ondakka.",
+   "Casa Lavanda ile üç yıldır devam eden, kreatif prodüksiyon ve sosyal medya yönetimini kapsayan bir iş birliği. Mevsimsel dönüşümlerden ilham alan görsel anlatı, gastronomi, mimari ve doğa arasındaki ilişkiyi ele alıyor. Mevsimlere göre kurgulanan yemek, mekân ve yaşam tarzı çekimleri, Casa Lavanda’nın yıl boyunca değişen atmosferini yansıtıyor. Proje, Ondakka bünyesinde geliştirildi."
   ],
   "img": [
    [
@@ -89,8 +89,8 @@ const P=[
   "role": "Art Direction & Creative Production",
   "photo": "Beste Zeybel",
   "text": [
-   "Art direction and creative production for Cevherun, a fine jewellery brand rooted in Istanbul’s Grand Bazaar. Inspired by the heritage of goldsmithing, the shoot explores the interplay of gold, light, and texture, highlighting the intricate craftsmanship and sculptural qualities of each piece through a contemporary visual language.",
-   "Köklerini İstanbul’un Kapalıçarşı’sından alan altın mücevher markası Cevherun için sanat yönetimi ve kreatif prodüksiyon. Kuyumculuk geleneğinden ilham alan çekim, altın, ışık ve doku arasındaki ilişkiye odaklanarak her parçanın incelikli işçiliğini ve heykelsi formunu çağdaş bir görsel dille öne çıkarıyor."
+   "Art direction and creative production for Cevherun, a fine jewellery brand rooted in Istanbul’s Grand Bazaar. Inspired by the heritage of goldsmithing, the shoot explores the interplay of gold, light, and texture, highlighting the intricate craftsmanship and sculptural qualities of each piece through a contemporary visual language. The project was developed at Ondakka.",
+   "Köklerini İstanbul’un Kapalıçarşı’sından alan altın mücevher markası Cevherun için sanat yönetimi ve kreatif prodüksiyon. Kuyumculuk geleneğinden ilham alan çekim, altın, ışık ve doku arasındaki ilişkiye odaklanarak her parçanın incelikli işçiliğini ve heykelsi formunu çağdaş bir görsel dille öne çıkarıyor. Proje, Ondakka bünyesinde geliştirildi."
   ],
   "img": [
    [
@@ -131,8 +131,8 @@ const P=[
   "role": "Art Direction, Creative Production & Social Media Management",
   "photo": "Can Mete",
   "text": [
-   "Creative production for Neolokal, a fine dining restaurant rooted in Anatolian culinary heritage. The visual narrative explores the stories behind each dish, tracing the relationship between ingredients, local traditions, and contemporary gastronomy. Through carefully composed food photography, each plate becomes a reflection of its origins, preparation, and cultural memory.",
-   "Anadolu’nun mutfak mirasından beslenen fine dining restoranı Neolokal için kreatif prodüksiyon. Her tabağın ardındaki hikâyeye odaklanan görsel anlatı, malzemeler, yerel gelenekler ve çağdaş gastronomi arasındaki ilişkiyi ele alıyor. Özenle kurgulanan yemek çekimleri aracılığıyla her tabak, kökenlerinin, hazırlanış sürecinin ve kültürel belleğin bir yansımasına dönüşüyor."
+   "Creative production for Neolokal, a fine dining restaurant rooted in Anatolian culinary heritage. The visual narrative explores the stories behind each dish, tracing the relationship between ingredients, local traditions, and contemporary gastronomy. Through carefully composed food photography, each plate becomes a reflection of its origins, preparation, and cultural memory. The project was developed at Ondakka.",
+   "Anadolu’nun mutfak mirasından beslenen fine dining restoranı Neolokal için kreatif prodüksiyon. Her tabağın ardındaki hikâyeye odaklanan görsel anlatı, malzemeler, yerel gelenekler ve çağdaş gastronomi arasındaki ilişkiyi ele alıyor. Özenle kurgulanan yemek çekimleri aracılığıyla her tabak, kökenlerinin, hazırlanış sürecinin ve kültürel belleğin bir yansımasına dönüşüyor. Proje, Ondakka bünyesinde geliştirildi."
   ],
   "img": [
    [
@@ -173,8 +173,8 @@ const P=[
   "role": "Art Direction & Creative Production",
   "photo": "Tolga Uz",
   "text": [
-   "Art direction and creative production for Magnol’s winter collection, with the aim of introducing the brand to a younger audience. Set in an office environment, the campaign reimagines everyday workwear through a playful approach to styling, placing handbags and scarves at the centre of a contemporary office narrative.",
-   "Magnol’un daha genç bir kitleye ulaşma hedefi doğrultusunda kış koleksiyonu için sanat yönetimi ve kreatif prodüksiyon. Ofis ortamında kurgulanan çekim, gündelik ofis stilini oyuncu bir styling yaklaşımıyla yeniden yorumlarken çanta ve fularları çağdaş bir ofis anlatısının merkezine yerleştiriyor."
+   "Art direction and creative production for Magnol’s winter collection, with the aim of introducing the brand to a younger audience. Set in an office environment, the campaign reimagines everyday workwear through a playful approach to styling, placing handbags and scarves at the centre of a contemporary office narrative. The project was developed at Ondakka.",
+   "Magnol’un daha genç bir kitleye ulaşma hedefi doğrultusunda kış koleksiyonu için sanat yönetimi ve kreatif prodüksiyon. Ofis ortamında kurgulanan çekim, gündelik ofis stilini oyuncu bir styling yaklaşımıyla yeniden yorumlarken çanta ve fularları çağdaş bir ofis anlatısının merkezine yerleştiriyor. Proje, Ondakka bünyesinde geliştirildi."
   ],
   "img": [
    [
@@ -215,8 +215,8 @@ const P=[
   "role": "Art Direction & Creative Production",
   "photo": "İsmail İleru",
   "text": [
-   "Art direction and creative production for Senden, a restaurant nestled within the antique-filled interiors of Hovagimyan Hotel. Drawing inspiration from the venue’s eclectic collection of objects, rich textures, and architectural details, the visual narrative brings together gastronomy, nostalgia, and the intimate atmosphere of the space.",
-   "Hovagimyan Otel’in antikalarla dolu iç mekânında yer alan Senden restoran için sanat yönetimi ve kreatif prodüksiyon. Mekânın eklektik obje koleksiyonundan, zengin dokularından ve mimari detaylarından ilham alan görsel anlatı, gastronomiyi nostalji ve mekânın samimi atmosferiyle bir araya getiriyor."
+   "Art direction and creative production for Senden, a restaurant nestled within the antique-filled interiors of Hovagimyan Hotel. Drawing inspiration from the venue’s eclectic collection of objects, rich textures, and architectural details, the visual narrative brings together gastronomy, nostalgia, and the intimate atmosphere of the space. The project was developed at Ondakka.",
+   "Hovagimyan Otel’in antikalarla dolu iç mekânında yer alan Senden restoran için sanat yönetimi ve kreatif prodüksiyon. Mekânın eklektik obje koleksiyonundan, zengin dokularından ve mimari detaylarından ilham alan görsel anlatı, gastronomiyi nostalji ve mekânın samimi atmosferiyle bir araya getiriyor. Proje, Ondakka bünyesinde geliştirildi."
   ],
   "img": [
    [
@@ -262,8 +262,8 @@ const P=[
   "role": "Art Direction & Creative Production",
   "photo": "İsmail İleru",
   "text": [
-   "Art direction and creative production for Be Cool as a Cucumber, a New York-based skincare brand. The shoot pairs the brand’s signature colour palette with complementary textures, creating a series of product compositions that reflect its visual identity.",
-   "New York merkezli cilt bakım markası Be Cool as a Cucumber için sanat yönetimi ve kreatif prodüksiyon. Markanın renk paletini tamamlayıcı dokularla eşleştiren çekim, görsel kimliği yansıtan bir dizi ürün kompozisyonu etrafında kurgulandı."
+   "Art direction and creative production for Be Cool as a Cucumber, a New York-based skincare brand. The shoot pairs the brand’s signature colour palette with complementary textures, creating a series of product compositions that reflect its visual identity. The project was developed at Ondakka.",
+   "New York merkezli cilt bakım markası Be Cool as a Cucumber için sanat yönetimi ve kreatif prodüksiyon. Markanın renk paletini tamamlayıcı dokularla eşleştiren çekim, görsel kimliği yansıtan bir dizi ürün kompozisyonu etrafında kurgulandı. Proje, Ondakka bünyesinde geliştirildi."
   ],
   "img": [
    [
@@ -304,8 +304,8 @@ const P=[
   "role": "Art Direction & Creative Production",
   "photo": "Can Mete",
   "text": [
-   "Art direction and creative production for Okra, a restaurant distinguished by its panoramic views. Drawing inspiration from the surrounding cityscape and natural light, the food photography captures the colours, textures, and compositions of each dish in dialogue with the atmosphere of the restaurant.",
-   "Panoramik manzarasıyla öne çıkan Okra restoran için sanat yönetimi ve kreatif prodüksiyon. Kent manzarasından ve doğal ışıktan ilham alan yemek çekimleri, her tabağın renk, doku ve kompozisyonunu mekânın atmosferiyle ilişki içinde ele alıyor."
+   "Art direction and creative production for Okra, a restaurant distinguished by its panoramic views. Drawing inspiration from the surrounding cityscape and natural light, the food photography captures the colours, textures, and compositions of each dish in dialogue with the atmosphere of the restaurant. The project was developed at Ondakka.",
+   "Panoramik manzarasıyla öne çıkan Okra restoran için sanat yönetimi ve kreatif prodüksiyon. Kent manzarasından ve doğal ışıktan ilham alan yemek çekimleri, her tabağın renk, doku ve kompozisyonunu mekânın atmosferiyle ilişki içinde ele alıyor. Proje, Ondakka bünyesinde geliştirildi."
   ],
   "img": [
    [
@@ -346,8 +346,8 @@ const P=[
   "role": "Art Direction & Creative Production",
   "photo": "Can Mete",
   "text": [
-   "Art direction and creative production for Topaz, overlooking the Bosphorus. The shoot brings together food and interior photography, exploring the relationship between the restaurant’s culinary identity, architectural details, and sweeping views of Istanbul. An emphasis on light, composition, and atmosphere captures the dining experience as a whole.",
-   "Boğaz manzarasına hâkim Topaz için sanat yönetimi ve kreatif prodüksiyon. Yemek ve mekân çekimlerini bir araya getiren çalışma, restoranın gastronomik kimliği, mimari detayları ve İstanbul manzarası arasındaki ilişkiye odaklanıyor. Işık, kompozisyon ve atmosfer üzerinden kurgulanan kareler, yemek deneyimini bir bütün olarak yansıtıyor."
+   "Art direction and creative production for Topaz, overlooking the Bosphorus. The shoot brings together food and interior photography, exploring the relationship between the restaurant’s culinary identity, architectural details, and sweeping views of Istanbul. An emphasis on light, composition, and atmosphere captures the dining experience as a whole. The project was developed at Ondakka.",
+   "Boğaz manzarasına hâkim Topaz için sanat yönetimi ve kreatif prodüksiyon. Yemek ve mekân çekimlerini bir araya getiren çalışma, restoranın gastronomik kimliği, mimari detayları ve İstanbul manzarası arasındaki ilişkiye odaklanıyor. Işık, kompozisyon ve atmosfer üzerinden kurgulanan kareler, yemek deneyimini bir bütün olarak yansıtıyor. Proje, Ondakka bünyesinde geliştirildi."
   ],
   "img": [
    [
@@ -430,8 +430,8 @@ const P=[
   "role": "Art Direction & Creative Production",
   "photo": "Can Mete",
   "text": [
-   "Art direction and creative production for Todos Los Días, focusing on the restaurant’s menu and signature dishes. The shoot highlights the ingredients, colours, and presentation of each plate, reflecting the distinctive character of the kitchen.",
-   "Todos Los Días için restoranın menüsüne ve imza tabaklarına odaklanan sanat yönetimi ve kreatif prodüksiyon. Yemek çekimleri, her tabağın malzemelerini, renklerini ve sunumunu öne çıkararak mutfağın kendine özgü karakterini yansıtıyor."
+   "Art direction and creative production for Todos Los Días, focusing on the restaurant’s menu and signature dishes. The shoot highlights the ingredients, colours, and presentation of each plate, reflecting the distinctive character of the kitchen. The project was developed at Ondakka.",
+   "Todos Los Días için restoranın menüsüne ve imza tabaklarına odaklanan sanat yönetimi ve kreatif prodüksiyon. Yemek çekimleri, her tabağın malzemelerini, renklerini ve sunumunu öne çıkararak mutfağın kendine özgü karakterini yansıtıyor. Proje, Ondakka bünyesinde geliştirildi."
   ],
   "img": [
    [
